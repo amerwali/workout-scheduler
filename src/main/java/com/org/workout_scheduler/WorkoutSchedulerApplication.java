@@ -1,0 +1,13 @@
+package com.org.workout_scheduler;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class WorkoutSchedulerApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(WorkoutSchedulerApplication.class, args);
+	}
+
+}
