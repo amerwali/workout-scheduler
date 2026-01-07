@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Workout Scheduler (env)",
+      "request": "launch",
+      "mainClass": "com.org.workout_scheduler.WorkoutSchedulerApplication",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
